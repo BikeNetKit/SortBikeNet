@@ -1,6 +1,7 @@
 # <a href="https://docs.bikenetkit.org/SortBikeNet/"><img src="https://github.com/BikeNetKit/SortBikeNet/raw/main/docs/source/_static/logo_sortbikenet.svg" alt="FixBikeNet" width="275.32" height="59"></a>
 
 [![PyPI Version](https://img.shields.io/pypi/v/sortbikenet?color=10d249)](https://pypi.org/project/SortBikeNet/)
+[![Human created](https://raw.githubusercontent.com/BikeNetKit/.github/refs/heads/main/profile/_static/badge_humancreated.svg)](https://github.com/BikeNetKit/.github/blob/main/CONTRIBUTING.md#ai-usage-policy)
 [![Mastodon Follow](https://img.shields.io/mastodon/follow/116693348622375119?domain=https%3A%2F%2Ffosstodon.org)](https://fosstodon.org/@BikeNetKit)
 
 The Python package `sortbikenet` sorts links in a bike network plan for the best build order, to cover the city fast and with direct routes.

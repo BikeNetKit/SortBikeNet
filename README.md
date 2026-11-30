@@ -42,7 +42,7 @@ If you use SortBikeNet, please cite the primary paper:
   author = {Sebastiao, Cl{\'e}ment and Szell, Michael},
   journal = {arXiv preprint arXiv:2611.37605},
   year = {2026},
-  doi = {arXiv.2611.37605}
+  doi = {10.48550/arXiv.2611.37605}
 }
 ```
 </details>

@@ -19,7 +19,7 @@ Run:
 from pathlib import Path
 import sys
 
-from growth import SortBike
+from .growth import SortBike
 
 # =============================================================================
 # CONFIGURATION — edit these values before running

@@ -16,9 +16,9 @@ url: "https://github.com/BikeNetKit/SortBikeNet"
 preferred-citation:
   type: article
   authors:
-- family-names: "Sebastiao"
-  given-names: "Clément"
-  orcid: "https://orcid.org/0009-0009-3084-0071"
+  - family-names: "Sebastiao"
+    given-names: "Clément"
+    orcid: "https://orcid.org/0009-0009-3084-0071"
   - family-names: "Szell"
     given-names: "Michael"
     orcid: "https://orcid.org/0000-0003-3022-2483"
